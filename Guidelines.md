@@ -8,4 +8,4 @@
 * Wrap the body at 72 characters
 * Use the body to explain what and why vs. how
 
-Source: https://chris.beams.io/posts/git-commit/#capitalize
+Source: https://chris.beams.io/posts/git-commit/

@@ -1,1 +1,1 @@
-Welcome to the SDP wiki!
+Welcome to the Gyrodraw wiki!

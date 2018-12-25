@@ -1,1 +1,1 @@
-Welcome to the Gyrodraw wiki!
+Welcome to the GyroDraw wiki!
